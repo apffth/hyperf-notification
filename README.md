@@ -4,7 +4,7 @@
 [![Total Downloads](https://img.shields.io/packagist/dt/apffth/hyperf-notification.svg?style=flat-square)](https://packagist.org/packages/apffth/hyperf-notification)
 [![License](https://img.shields.io/packagist/l/apffth/hyperf-notification.svg?style=flat-square)](https://github.com/apffth/hyperf-notification/blob/master/LICENSE)
 [![PHP Version](https://img.shields.io/packagist/php-v/apffth/hyperf-notification.svg?style=flat-square)](https://packagist.org/packages/apffth/hyperf-notification)
-[![Hyperf Version](https://img.shields.io/badge/Hyperf-%3E%3D3.0-blue.svg?style=flat-square)](https://hyperf.io)
+[![Hyperf Version](https://img.shields.io/badge/Hyperf-3.1%20%7C%203.2-blue.svg?style=flat-square)](https://hyperf.io)
 [![CI](https://img.shields.io/github/actions/workflow/status/apffth/hyperf-notification/ci.yml?branch=master&style=flat-square)](https://github.com/apffth/hyperf-notification/actions/workflows/ci.yml)
 [![Code Style](https://img.shields.io/github/actions/workflow/status/apffth/hyperf-notification/cs.yml?branch=master&style=flat-square)](https://github.com/apffth/hyperf-notification/actions/workflows/cs.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/apffth/hyperf-notification.svg?style=flat-square)](https://github.com/apffth/hyperf-notification/stargazers)
@@ -32,7 +32,7 @@
 ## 环境要求
 
 - PHP >= 8.2
-- Hyperf >= 3.0
+- Hyperf 3.1 或 3.2（推荐 3.2；3.1 依赖的 Carbon 2 存在安全公告，可能被 Composer 阻止安装）
 
 ## 安装
 
